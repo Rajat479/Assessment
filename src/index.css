@@ -1,0 +1,121 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #c2e9fb, #a1c4fd);
+  color: #111;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.2rem;
+  color: #222;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.main-content {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.job-list,
+.saved-jobs {
+  flex: 1;
+  min-width: 300px;
+}
+
+.job-card {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.job-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.job-card p {
+  font-size: 0.95rem;
+  margin: 4px 0;
+  color: #333;
+}
+
+.job-card button {
+  margin-top: 15px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+.job-card button:not(:disabled) {
+  background-color: #111;
+  color: white;
+}
+
+.job-card button:disabled {
+  background-color: #aaa;
+  color: white;
+  cursor: not-allowed;
+}
+
+.saved {
+  border: 2px solid #111;
+}
+
+.job-list h2,
+.saved-jobs h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+
+  .search-bar {
+    font-size: 0.95rem;
+  }
+}
